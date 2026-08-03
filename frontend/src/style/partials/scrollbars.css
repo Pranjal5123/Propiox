@@ -1,0 +1,70 @@
+/**
+ * App-wide transparent scrollbars (Firefox + WebKit).
+ * Scrolling, drag, wheel, and touch behavior are unchanged — only visuals.
+ */
+
+html,
+html.dark,
+body,
+#root,
+.erp-app-shell,
+.erp-app-shell * {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+html *::-webkit-scrollbar,
+html.dark *::-webkit-scrollbar,
+.erp-app-shell *::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+html *::-webkit-scrollbar-track,
+html.dark *::-webkit-scrollbar-track,
+.erp-app-shell *::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+html *::-webkit-scrollbar-thumb,
+html.dark *::-webkit-scrollbar-thumb,
+.erp-app-shell *::-webkit-scrollbar-thumb {
+  background: transparent;
+  border: none;
+  border-radius: 999px;
+  box-shadow: none;
+}
+
+html *::-webkit-scrollbar-thumb:hover,
+html *::-webkit-scrollbar-thumb:active,
+html.dark *::-webkit-scrollbar-thumb:hover,
+html.dark *::-webkit-scrollbar-thumb:active,
+.erp-app-shell *::-webkit-scrollbar-thumb:hover,
+.erp-app-shell *::-webkit-scrollbar-thumb:active {
+  background: transparent;
+}
+
+html *::-webkit-scrollbar-corner,
+html.dark *::-webkit-scrollbar-corner,
+.erp-app-shell *::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Scrollable regions that previously hid scrollbars — keep scroll, show transparent bar */
+.navigation,
+.navigation .ant-layout-sider-children,
+.crm-list-toolbar,
+.notification,
+.notif-panel__list,
+.kanban-board-viewport,
+.kanban-column__body,
+.ant-table-body,
+.ant-table-content,
+.ant-table-container,
+.ant-drawer-body,
+.ant-modal-body,
+.ant-select-dropdown .rc-virtual-list-holder {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+  -ms-overflow-style: auto;
+}

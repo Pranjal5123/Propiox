@@ -1,0 +1,148 @@
+.crm-reports-page {
+  padding: 0 0 24px;
+}
+
+.crm-reports-page-header {
+  margin-bottom: 8px;
+}
+
+.crm-reports-loading {
+  display: flex;
+  justify-content: center;
+  padding: 64px 0;
+}
+
+.crm-reports-summary-row {
+  margin-bottom: 16px;
+}
+
+.crm-reports-summary-card {
+  border-radius: 14px;
+  height: 100%;
+}
+
+.crm-reports-summary-card__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.55);
+  margin-bottom: 8px;
+}
+
+.crm-reports-summary-card__icon {
+  font-size: 18px;
+  opacity: 0.75;
+}
+
+.crm-reports-summary-card__value {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.crm-reports-summary-card__hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+}
+
+html.dark .crm-reports-summary-card__head,
+.erp-app-shell--dark .crm-reports-summary-card__head {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.crm-reports-unassigned-banner {
+  margin-bottom: 16px;
+  border-radius: 12px;
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+}
+
+html.dark .crm-reports-unassigned-banner,
+.erp-app-shell--dark .crm-reports-unassigned-banner {
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.35);
+}
+
+.crm-reports-table-card {
+  border-radius: 14px;
+}
+
+.crm-reports-table-card .ant-table {
+  background: transparent;
+}
+
+.crm-reports-table-card .ant-table-cell.crm-salesperson-name-col {
+  vertical-align: top;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+.crm-salesperson-name-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+  max-width: 300px;
+  padding: 2px 0;
+}
+
+.crm-salesperson-name-link {
+  display: block !important;
+  padding: 0 !important;
+  height: auto !important;
+  max-width: 100%;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: left;
+  white-space: normal !important;
+}
+
+.crm-salesperson-name-cell__name {
+  display: inline;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.crm-salesperson-name-cell__email {
+  display: block;
+  font-size: 12px;
+  line-height: 1.45;
+  word-break: break-all;
+  white-space: normal;
+  max-width: 100%;
+}
+
+.crm-reports-detail-card {
+  border-radius: 12px;
+}
+
+.crm-reports-detail-card--calls {
+  background: rgba(22, 119, 255, 0.04);
+  border: 1px solid rgba(22, 119, 255, 0.12);
+}
+
+html.dark .crm-reports-detail-card--calls,
+.erp-app-shell--dark .crm-reports-detail-card--calls {
+  background: rgba(22, 119, 255, 0.08);
+  border-color: rgba(22, 119, 255, 0.22);
+}
+
+.crm-reports-detail-card__value {
+  margin-top: 6px;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.crm-reports-detail-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}

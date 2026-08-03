@@ -1,0 +1,2115 @@
+.moneyInput {
+  width: 100%;
+}
+.moneyInput {
+  width: 100%;
+}
+
+.moneyInput input {
+  text-align: right;
+}
+
+/* Subtle app backdrop so content reads as “cards on canvas” (real-estate CRM polish). */
+.erp-app-shell:not(.erp-app-shell--dark) {
+  background-color: #f1f5f9;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 6% -6%, rgba(13, 148, 136, 0.08), transparent 55%),
+    radial-gradient(ellipse 65% 42% at 98% 0%, rgba(56, 189, 248, 0.07), transparent 50%),
+    linear-gradient(165deg, #f8fafc 0%, #f1f5f9 45%, #eef2f7 100%);
+}
+
+.erp-app-shell {
+  min-height: 100vh;
+  transition: background 0.4s ease;
+  animation: shellFadeIn 0.45s ease;
+}
+
+.erp-app-shell.erp-app-shell--dark {
+  --crm-dark-bg: #0F1117;
+  --crm-dark-sidebar: #13151C;
+  --crm-dark-navbar: #1A1D27;
+  --crm-dark-card: #1A1D27;
+  --crm-dark-border: #2A2D3E;
+  --crm-dark-primary: #00D4AA;
+  --crm-dark-primary-glow: #33E0BE;
+  --crm-dark-secondary: #6C63FF;
+  --crm-dark-secondary-glow: #8B84FF;
+  --crm-dark-gradient: linear-gradient(135deg, #00D4AA 0%, #6C63FF 100%);
+  --crm-dark-text: #E8EAF0;
+  --crm-dark-text-secondary: #8B8FA8;
+  --crm-dark-text-muted: #5C6078;
+  --crm-dark-success: #00E5A0;
+  --crm-dark-warning: #FFB547;
+  --crm-dark-danger: #FF6B35;
+  --crm-dark-hot: #FF6B35;
+  --crm-dark-chart-bar: rgba(0, 212, 170, 0.45);
+  --crm-dark-chart-line: #6C63FF;
+  --crm-dark-chart-active: #00D4AA;
+  background-color: #0F1117 !important;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 6% -6%, rgba(0, 212, 170, 0.06), transparent 55%),
+    radial-gradient(ellipse 65% 42% at 98% 0%, rgba(108, 99, 255, 0.05), transparent 50%) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark > .ant-layout,
+.erp-app-shell.erp-app-shell--dark .ant-layout {
+  background: transparent !important;
+}
+
+.erp-app-shell .ant-card,
+.erp-app-shell .whiteBox {
+  border-radius: 12px;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.erp-app-shell .ant-card:hover,
+.erp-app-shell .whiteBox:hover {
+  transform: translateY(-2px);
+}
+
+.erp-app-shell:not(.erp-app-shell--dark) .ant-card,
+.erp-app-shell:not(.erp-app-shell--dark) .whiteBox {
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 20px -18px rgba(15, 23, 42, 0.42);
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-card,
+.erp-app-shell.erp-app-shell--dark .whiteBox {
+  background: var(--crm-dark-card);
+  border: 1px solid var(--crm-dark-border);
+  border-radius: 12px;
+  box-shadow: 0 12px 26px -24px rgba(0, 0, 0, 0.95);
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-card:hover,
+.erp-app-shell.erp-app-shell--dark .whiteBox:hover {
+  border-color: var(--crm-dark-primary);
+  box-shadow:
+    0 0 0 1px rgba(0, 212, 170, 0.24),
+    0 20px 34px -26px rgba(0, 0, 0, 1);
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-table,
+.erp-app-shell.erp-app-shell--dark .ant-table-container {
+  background: transparent;
+}
+
+.crm-dashboard {
+  --dashboard-ink: #172033;
+  --dashboard-muted: #64748b;
+  --dashboard-panel: rgba(255, 255, 255, 0.84);
+  --dashboard-border: rgba(226, 232, 240, 0.9);
+}
+
+@keyframes crm-dashboard-fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.crm-dashboard-enter {
+  opacity: 0;
+  animation: crm-dashboard-fadeSlideUp 0.4s ease forwards;
+  animation-delay: var(--enter-delay, 0ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crm-dashboard-enter {
+    opacity: 1;
+    animation: none;
+    transform: none;
+  }
+}
+
+.crm-dashboard__hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 14px;
+  padding: 16px 18px;
+  border: 1px solid var(--dashboard-border);
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 8% 20%, rgba(13, 148, 136, 0.12), transparent 30%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(241, 245, 249, 0.78));
+  box-shadow: 0 16px 34px -30px rgba(15, 23, 42, 0.55);
+}
+
+.crm-dashboard__hero-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.crm-dashboard__identity {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.crm-dashboard__identity-avatar {
+  flex: 0 0 auto;
+  border: 2px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 24px -16px rgba(15, 23, 42, 0.55);
+  font-weight: 700;
+}
+
+.crm-dashboard__identity-avatar--admin {
+  background: linear-gradient(145deg, #0d9488, #0f766e) !important;
+  color: #fff !important;
+}
+
+.crm-dashboard__identity-avatar--sales {
+  background: linear-gradient(145deg, #2563eb, #1d4ed8) !important;
+  color: #fff !important;
+}
+
+.crm-dashboard__identity-avatar--neutral {
+  background: linear-gradient(145deg, #64748b, #475569) !important;
+  color: #fff !important;
+}
+
+.crm-dashboard__identity-copy {
+  min-width: 0;
+}
+
+.crm-dashboard__identity-topline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.crm-dashboard__role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.crm-dashboard__role-badge--admin {
+  color: #0f766e;
+  background: rgba(13, 148, 136, 0.12);
+  border: 1px solid rgba(13, 148, 136, 0.22);
+}
+
+.crm-dashboard__role-badge--sales {
+  color: #1d4ed8;
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+}
+
+.crm-dashboard__role-badge--neutral {
+  color: #475569;
+  background: rgba(100, 116, 139, 0.12);
+  border: 1px solid rgba(100, 116, 139, 0.18);
+}
+
+.crm-dashboard__permission-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.crm-dashboard__permission-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(226, 232, 240, 0.95);
+  color: var(--dashboard-ink);
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.crm-dashboard__eyebrow,
+.crm-dashboard-panel-heading span {
+  display: inline-flex;
+  margin-bottom: 4px;
+  color: #0d9488;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.crm-dashboard__hero h2,
+.crm-dashboard-panel-heading h3,
+.crm-dashboard-table-card h3 {
+  margin: 0;
+  color: var(--dashboard-ink);
+  font-size: 16px;
+  letter-spacing: -0.03em;
+}
+
+.crm-dashboard__hero p {
+  margin: 5px 0 0;
+  color: var(--dashboard-muted);
+  font-size: 11.5px;
+}
+
+.crm-dashboard__hero-action {
+  border-radius: 999px !important;
+  box-shadow: 0 12px 24px -18px rgba(13, 148, 136, 0.95);
+}
+
+.crm-dashboard__loading {
+  display: grid;
+  place-items: center;
+  min-height: 240px;
+}
+
+.crm-dashboard__section {
+  margin-top: 14px;
+}
+
+.crm-dashboard .ant-row {
+  align-items: stretch;
+}
+
+.crm-dashboard .ant-col {
+  display: flex;
+}
+
+.crm-dashboard-card {
+  position: relative;
+  flex: 1;
+  min-height: 124px;
+  padding: 14px;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 85% 12%, rgba(13, 148, 136, 0.12), transparent 34%),
+    var(--dashboard-panel);
+  box-shadow: 0 14px 30px -28px rgba(15, 23, 42, 0.62);
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.crm-dashboard-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(13, 148, 136, 0.26);
+  box-shadow: 0 18px 36px -30px rgba(15, 23, 42, 0.72);
+}
+
+.crm-dashboard-card--amber {
+  background:
+    radial-gradient(circle at 85% 12%, rgba(245, 158, 11, 0.16), transparent 34%),
+    var(--dashboard-panel);
+}
+
+.crm-dashboard-card--rose {
+  background:
+    radial-gradient(circle at 85% 12%, rgba(244, 63, 94, 0.14), transparent 34%),
+    var(--dashboard-panel);
+}
+
+.crm-dashboard-card--violet {
+  background:
+    radial-gradient(circle at 85% 12%, rgba(139, 92, 246, 0.14), transparent 34%),
+    var(--dashboard-panel);
+}
+
+.crm-dashboard-card__topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.crm-dashboard-card__icon {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  border-radius: 10px;
+  color: #0f766e;
+  background: rgba(13, 148, 136, 0.1);
+}
+
+.crm-dashboard-card__value {
+  margin-top: 12px;
+  color: var(--dashboard-ink);
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.crm-dashboard-card__accent {
+  margin-top: 8px;
+  color: #0d9488;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.crm-dashboard-card__meta {
+  margin-top: 9px;
+  color: var(--dashboard-muted);
+  font-size: 11px;
+}
+
+.crm-dashboard-card__link {
+  height: auto !important;
+  padding: 0 !important;
+  font-size: 12px !important;
+  font-weight: 700;
+}
+
+.crm-dashboard-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.crm-dashboard-funnel,
+.crm-dashboard-table-card {
+  height: 100%;
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.crm-dashboard-followups {
+  width: 100%;
+  min-height: 0;
+  padding: 15px;
+  border-radius: 16px;
+}
+
+.crm-dashboard-funnel__flow {
+  display: grid;
+  gap: 8px;
+}
+
+.crm-dashboard-funnel__stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 108px 1fr 80px 14px;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid transparent;
+  border-radius: 13px;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.crm-dashboard-funnel__stage:hover,
+.crm-dashboard-funnel__stage--active {
+  transform: translateX(2px);
+  border-color: rgba(13, 148, 136, 0.2);
+  background: rgba(13, 148, 136, 0.06);
+}
+
+.crm-dashboard-funnel__label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.crm-dashboard-funnel__label strong {
+  color: var(--dashboard-ink);
+  font-size: 12.5px;
+}
+
+.crm-dashboard-funnel__bar-wrap {
+  height: 24px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(226, 232, 240, 0.58);
+  overflow: hidden;
+}
+
+.crm-dashboard-funnel__bar {
+  height: 100%;
+  border-radius: inherit;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  transition: width 0.35s ease;
+}
+
+.crm-dashboard-funnel__arrow {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.crm-dashboard-funnel__stats {
+  display: grid;
+  gap: 2px;
+  justify-items: end;
+  color: #64748b;
+  font-size: 10px;
+}
+
+.crm-dashboard-funnel__stats strong {
+  color: var(--dashboard-ink);
+  font-size: 11px;
+}
+
+.crm-dashboard-funnel__insights {
+  margin-top: 14px;
+  padding: 13px;
+  border: 1px solid rgba(226, 232, 240, 0.86);
+  border-radius: 14px;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(13, 148, 136, 0.12), transparent 28%),
+    rgba(248, 250, 252, 0.72);
+}
+
+.crm-dashboard-funnel__insight-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.crm-dashboard-funnel__insight-heading span {
+  display: block;
+  color: #0d9488;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.crm-dashboard-funnel__insight-heading h4 {
+  margin: 3px 0 0;
+  color: var(--dashboard-ink);
+  font-size: 14px;
+}
+
+.crm-dashboard-funnel__insight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.crm-dashboard-funnel__insight-grid div {
+  padding: 9px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.crm-dashboard-funnel__insight-grid span {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.crm-dashboard-funnel__insight-grid strong {
+  display: block;
+  margin-top: 3px;
+  color: var(--dashboard-ink);
+  font-size: 14px;
+}
+
+.crm-dashboard-funnel__lead-list {
+  display: grid;
+  gap: 7px;
+  margin-top: 10px;
+}
+
+.crm-dashboard-funnel__lead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 9px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.62);
+}
+
+.crm-dashboard-funnel__lead span {
+  color: var(--dashboard-ink);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.crm-dashboard-funnel__lead small,
+.crm-dashboard-funnel__empty {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.crm-dashboard-funnel__empty {
+  padding: 10px;
+  border: 1px dashed rgba(148, 163, 184, 0.55);
+  border-radius: 11px;
+  text-align: center;
+}
+
+.crm-dashboard-funnel__kanban {
+  margin-top: 10px;
+  border-radius: 999px !important;
+  font-weight: 700;
+}
+
+.crm-dashboard-side-stack {
+  display: grid;
+  align-self: stretch;
+  grid-template-rows: 1fr 0.82fr 1.08fr;
+  width: 100%;
+  height: 100%;
+  gap: 12px;
+}
+
+.crm-dashboard-hot-meter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+  padding: 14px;
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 82% 16%, rgba(245, 158, 11, 0.17), transparent 32%),
+    var(--dashboard-panel);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.crm-dashboard-hot-meter:hover,
+.crm-dashboard-completion-meter:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 34px -30px rgba(15, 23, 42, 0.78);
+}
+
+.crm-dashboard-hot-meter__body {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  align-items: center;
+  gap: 13px;
+}
+
+.crm-dashboard-hot-meter__dial {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 78px;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at center, var(--dashboard-panel) 0 55%, transparent 56%),
+    conic-gradient(#f97316 var(--hot-meter-percent), rgba(226, 232, 240, 0.82) 0);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.58),
+    0 12px 24px -22px rgba(249, 115, 22, 0.85);
+  animation: hotMeterPop 0.55s ease both, hotMeterGlow 2.8s ease-in-out infinite;
+  transition: transform 0.25s ease;
+}
+
+.crm-dashboard-hot-meter:hover .crm-dashboard-hot-meter__dial {
+  transform: scale(1.04) rotate(2deg);
+}
+
+.crm-dashboard-hot-meter__dial::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(245, 158, 11, 0.16);
+  border-radius: inherit;
+}
+
+.crm-dashboard-hot-meter__dial span {
+  position: relative;
+  z-index: 1;
+  color: var(--dashboard-ink);
+  font-size: 20px;
+  font-weight: 850;
+  letter-spacing: -0.05em;
+}
+
+.crm-dashboard-hot-meter__body strong {
+  display: block;
+  color: var(--dashboard-ink);
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+.crm-dashboard-hot-meter__body p {
+  margin: 6px 0 0;
+  color: var(--dashboard-muted);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.crm-dashboard-completion-meter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+  padding: 14px;
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 82% 16%, rgba(34, 197, 94, 0.14), transparent 32%),
+    var(--dashboard-panel);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.crm-dashboard-completion-meter__body {
+  display: grid;
+  gap: 10px;
+}
+
+.crm-dashboard-completion-meter__bar {
+  height: 12px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(226, 232, 240, 0.76);
+  overflow: hidden;
+}
+
+.crm-dashboard-completion-meter__bar span {
+  display: block;
+  height: 100%;
+  min-width: 6px;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #22c55e, #14b8a6);
+  box-shadow: 0 8px 18px -12px rgba(34, 197, 94, 0.9);
+  animation: completionBarGrow 0.7s ease both, completionBarSheen 2.4s ease-in-out infinite;
+  transform-origin: left center;
+  transition: width 0.35s ease, filter 0.22s ease;
+}
+
+.crm-dashboard-completion-meter:hover .crm-dashboard-completion-meter__bar span {
+  filter: brightness(1.08);
+}
+
+.crm-dashboard-completion-meter__stats strong {
+  display: block;
+  color: var(--dashboard-ink);
+  font-size: 13px;
+}
+
+.crm-dashboard-completion-meter__stats p {
+  margin: 5px 0 0;
+  color: var(--dashboard-muted);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.crm-dashboard-followups {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 82% 14%, rgba(244, 63, 94, 0.13), transparent 30%),
+    var(--dashboard-panel);
+}
+
+.crm-dashboard-followups__alert {
+  display: grid;
+  place-items: center;
+  min-width: 23px;
+  height: 23px;
+  padding: 0 7px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  background: #ef4444;
+  box-shadow: 0 8px 18px -12px rgba(239, 68, 68, 0.95);
+}
+
+.crm-dashboard-followups__number {
+  color: var(--dashboard-ink);
+  font-size: 34px;
+  font-weight: 850;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.crm-dashboard-followups p {
+  margin: 8px 0 12px;
+  color: var(--dashboard-muted);
+  font-size: 11.5px;
+}
+
+.crm-dashboard-followups__split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 7px;
+  padding: 9px 10px;
+  border-radius: 11px;
+  color: #475569;
+  background: rgba(241, 245, 249, 0.72);
+}
+
+.crm-dashboard-followups__split strong {
+  color: var(--dashboard-ink);
+}
+
+.crm-dashboard-followups__split--danger {
+  color: #b91c1c;
+  background: rgba(254, 226, 226, 0.82);
+}
+
+.crm-dashboard-followups__split--danger strong {
+  color: #dc2626;
+}
+
+.crm-dashboard-followups__button {
+  margin-top: auto;
+  border-radius: 999px !important;
+}
+
+.crm-dashboard-table-card h3 {
+  margin-bottom: 12px;
+  padding: 0 4px;
+}
+
+@keyframes hotMeterPop {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes hotMeterGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0 rgba(249, 115, 22, 0));
+  }
+  50% {
+    filter: drop-shadow(0 0 10px rgba(249, 115, 22, 0.18));
+  }
+}
+
+@keyframes completionBarGrow {
+  from {
+    transform: scaleX(0.1);
+    opacity: 0.7;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes completionBarSheen {
+  0%,
+  100% {
+    box-shadow: 0 8px 18px -12px rgba(34, 197, 94, 0.9);
+  }
+  50% {
+    box-shadow: 0 8px 18px -12px rgba(34, 197, 94, 0.9), 0 0 12px rgba(20, 184, 166, 0.2);
+  }
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard {
+  --dashboard-ink: var(--crm-dark-text);
+  --dashboard-muted: var(--crm-dark-text-secondary);
+  --dashboard-panel: var(--crm-dark-card);
+  --dashboard-border: var(--crm-dark-border);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__hero,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-card,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-followups {
+  background:
+    radial-gradient(circle at 82% 12%, rgba(108, 99, 255, 0.12), transparent 34%),
+    linear-gradient(145deg, rgba(26, 29, 39, 0.98), rgba(19, 21, 28, 0.92));
+  border-color: var(--dashboard-border);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__role-badge--admin {
+  color: #5eead4;
+  background: rgba(13, 148, 136, 0.16);
+  border-color: rgba(45, 212, 191, 0.24);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__role-badge--sales {
+  color: #93c5fd;
+  background: rgba(37, 99, 235, 0.16);
+  border-color: rgba(96, 165, 250, 0.24);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__permission-chip {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--dashboard-border);
+  color: var(--dashboard-ink);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__identity-avatar {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__eyebrow,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-panel-heading span,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-card__accent,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__insight-heading span {
+  color: var(--crm-dark-primary-glow);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__hero-action,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__kanban,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-followups__button {
+  background: var(--crm-dark-gradient) !important;
+  border-color: transparent !important;
+  border-radius: 8px !important;
+  color: #0F1117 !important;
+  box-shadow: 0 12px 28px -18px rgba(0, 212, 170, 0.55) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__hero-action:hover,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__kanban:hover,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-followups__button:hover {
+  background: linear-gradient(135deg, #33E0BE 0%, #8B84FF 100%) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__bar-wrap,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-followups__split {
+  background: rgba(42, 45, 62, 0.72);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__stage:hover,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__stage--active {
+  border-color: rgba(0, 212, 170, 0.45);
+  background: rgba(0, 212, 170, 0.1);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__insights {
+  border-color: var(--crm-dark-border);
+  background:
+    radial-gradient(circle at 88% 18%, rgba(108, 99, 255, 0.12), transparent 28%),
+    rgba(26, 29, 39, 0.82);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__insight-grid div,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__lead {
+  background: rgba(42, 45, 62, 0.72);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-hot-meter {
+  background:
+    radial-gradient(circle at 82% 16%, rgba(255, 107, 53, 0.16), transparent 32%),
+    var(--crm-dark-card);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-completion-meter {
+  background:
+    radial-gradient(circle at 82% 16%, rgba(0, 229, 160, 0.12), transparent 32%),
+    var(--crm-dark-card);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-completion-meter__bar {
+  background: rgba(42, 45, 62, 0.9);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-hot-meter__dial {
+  background:
+    radial-gradient(circle at center, var(--crm-dark-card) 0 55%, transparent 56%),
+    conic-gradient(var(--crm-dark-warning) var(--hot-meter-percent), rgba(30, 30, 46, 0.92) 0);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-followups__split--danger {
+  background: rgba(239, 68, 68, 0.14);
+  color: var(--crm-dark-danger);
+}
+
+@media (max-width: 768px) {
+  .crm-dashboard__hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .crm-dashboard__identity {
+    align-items: center;
+  }
+
+  .crm-dashboard__hero-action {
+    width: 100%;
+  }
+
+  .crm-dashboard-funnel__stage {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  .crm-dashboard-funnel__stats {
+    justify-items: start;
+  }
+
+  .crm-dashboard-funnel__insight-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .crm-dashboard-side-stack {
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  .crm-dashboard-hot-meter__body {
+    grid-template-columns: 74px 1fr;
+  }
+
+  .crm-dashboard-hot-meter__dial {
+    width: 68px;
+    height: 68px;
+  }
+
+  .crm-dashboard-funnel__arrow {
+    display: none;
+  }
+}
+
+@keyframes shellFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Call Meter styles */
+.crm-dashboard-call-meter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+  padding: 14px;
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 82% 16%, rgba(6, 182, 212, 0.15), transparent 32%),
+    var(--dashboard-panel);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.crm-dashboard-call-meter:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 34px -30px rgba(6, 182, 212, 0.4);
+}
+
+.crm-dashboard-call-meter__body {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  align-items: center;
+  gap: 13px;
+}
+
+.crm-dashboard-call-meter__dial {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 78px;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at center, var(--dashboard-panel) 0 55%, transparent 56%),
+    conic-gradient(#0ea5e9 var(--call-meter-percent), rgba(226, 232, 240, 0.82) 0);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.58),
+    0 12px 24px -22px rgba(14, 165, 233, 0.85);
+  animation: callMeterPop 0.55s ease both, callMeterGlow 2.8s ease-in-out infinite;
+  transition: transform 0.25s ease;
+}
+
+.crm-dashboard-call-meter:hover .crm-dashboard-call-meter__dial {
+  transform: scale(1.06) rotate(3deg);
+}
+
+.crm-dashboard-call-meter__dial::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(14, 165, 233, 0.16);
+  border-radius: inherit;
+}
+
+.crm-dashboard-call-meter__dial span {
+  position: relative;
+  z-index: 1;
+  color: var(--dashboard-ink);
+  font-size: 20px;
+  font-weight: 850;
+  letter-spacing: -0.05em;
+}
+
+.crm-dashboard-call-meter__body strong {
+  display: block;
+  color: var(--dashboard-ink);
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+.crm-dashboard-call-meter__body p {
+  margin: 6px 0 0;
+  color: var(--dashboard-muted);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+/* Call Meter Animations */
+@keyframes callMeterPop {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes callMeterGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 0 rgba(14, 165, 233, 0));
+  }
+  50% {
+    filter: drop-shadow(0 0 10px rgba(14, 165, 233, 0.18));
+  }
+}
+
+/* Dark mode overrides for Call Meter */
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-call-meter {
+  background:
+    radial-gradient(circle at 82% 16%, rgba(6, 182, 212, 0.16), transparent 32%),
+    var(--crm-dark-card);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-call-meter__dial {
+  background:
+    radial-gradient(circle at center, var(--crm-dark-card) 0 55%, transparent 56%),
+    conic-gradient(#0ea5e9 var(--call-meter-percent), rgba(30, 30, 46, 0.92) 0);
+}
+
+/* Mobile responsive overrides for Call Meter */
+@media (max-width: 768px) {
+  .crm-dashboard-call-meter__body {
+    grid-template-columns: 74px 1fr;
+  }
+
+  .crm-dashboard-call-meter__dial {
+    width: 68px;
+    height: 68px;
+  }
+}
+
+.moneyInput input {
+  text-align: right;
+}
+
+/* Subtle app backdrop so content reads as “cards on canvas” (real-estate CRM polish). */
+.erp-app-shell:not(.erp-app-shell--dark) {
+  background-color: #f1f5f9;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 6% -6%, rgba(13, 148, 136, 0.08), transparent 55%),
+    radial-gradient(ellipse 65% 42% at 98% 0%, rgba(56, 189, 248, 0.07), transparent 50%),
+    linear-gradient(165deg, #f8fafc 0%, #f1f5f9 45%, #eef2f7 100%);
+}
+
+.erp-app-shell {
+  min-height: 100vh;
+  transition: background 0.4s ease;
+  animation: shellFadeIn 0.45s ease;
+}
+
+.erp-app-shell.erp-app-shell--dark {
+  --crm-dark-bg: #0F1117;
+  --crm-dark-sidebar: #13151C;
+  --crm-dark-navbar: #1A1D27;
+  --crm-dark-card: #1A1D27;
+  --crm-dark-border: #2A2D3E;
+  --crm-dark-primary: #00D4AA;
+  --crm-dark-primary-glow: #33E0BE;
+  --crm-dark-secondary: #6C63FF;
+  --crm-dark-secondary-glow: #8B84FF;
+  --crm-dark-gradient: linear-gradient(135deg, #00D4AA 0%, #6C63FF 100%);
+  --crm-dark-text: #E8EAF0;
+  --crm-dark-text-secondary: #8B8FA8;
+  --crm-dark-text-muted: #5C6078;
+  --crm-dark-success: #00E5A0;
+  --crm-dark-warning: #FFB547;
+  --crm-dark-danger: #FF6B35;
+  --crm-dark-hot: #FF6B35;
+  --crm-dark-chart-bar: rgba(0, 212, 170, 0.45);
+  --crm-dark-chart-line: #6C63FF;
+  --crm-dark-chart-active: #00D4AA;
+  background-color: #0F1117 !important;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 6% -6%, rgba(0, 212, 170, 0.06), transparent 55%),
+    radial-gradient(ellipse 65% 42% at 98% 0%, rgba(108, 99, 255, 0.05), transparent 50%) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark > .ant-layout,
+.erp-app-shell.erp-app-shell--dark .ant-layout {
+  background: transparent !important;
+}
+
+.erp-app-shell .ant-card,
+.erp-app-shell .whiteBox {
+  border-radius: 12px;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.erp-app-shell .ant-card:hover,
+.erp-app-shell .whiteBox:hover {
+  transform: translateY(-2px);
+}
+
+.erp-app-shell:not(.erp-app-shell--dark) .ant-card,
+.erp-app-shell:not(.erp-app-shell--dark) .whiteBox {
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 20px -18px rgba(15, 23, 42, 0.42);
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-card,
+.erp-app-shell.erp-app-shell--dark .whiteBox {
+  background: var(--crm-dark-card);
+  border: 1px solid var(--crm-dark-border);
+  border-radius: 12px;
+  box-shadow: 0 12px 26px -24px rgba(0, 0, 0, 0.95);
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-card:hover,
+.erp-app-shell.erp-app-shell--dark .whiteBox:hover {
+  border-color: var(--crm-dark-primary);
+  box-shadow:
+    0 0 0 1px rgba(0, 212, 170, 0.24),
+    0 20px 34px -26px rgba(0, 0, 0, 1);
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-table,
+.erp-app-shell.erp-app-shell--dark .ant-table-container {
+  background: transparent;
+}
+
+.crm-dashboard {
+  --dashboard-ink: #172033;
+  --dashboard-muted: #64748b;
+  --dashboard-panel: rgba(255, 255, 255, 0.84);
+  --dashboard-border: rgba(226, 232, 240, 0.9);
+}
+
+@keyframes crm-dashboard-fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.crm-dashboard-enter {
+  opacity: 0;
+  animation: crm-dashboard-fadeSlideUp 0.4s ease forwards;
+  animation-delay: var(--enter-delay, 0ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crm-dashboard-enter {
+    opacity: 1;
+    animation: none;
+    transform: none;
+  }
+}
+
+.crm-dashboard__hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 14px;
+  padding: 16px 18px;
+  border: 1px solid var(--dashboard-border);
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 8% 20%, rgba(13, 148, 136, 0.12), transparent 30%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(241, 245, 249, 0.78));
+  box-shadow: 0 16px 34px -30px rgba(15, 23, 42, 0.55);
+}
+
+.crm-dashboard__hero-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.crm-dashboard__identity {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.crm-dashboard__identity-avatar {
+  flex: 0 0 auto;
+  border: 2px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 24px -16px rgba(15, 23, 42, 0.55);
+  font-weight: 700;
+}
+
+.crm-dashboard__identity-avatar--admin {
+  background: linear-gradient(145deg, #0d9488, #0f766e) !important;
+  color: #fff !important;
+}
+
+.crm-dashboard__identity-avatar--sales {
+  background: linear-gradient(145deg, #2563eb, #1d4ed8) !important;
+  color: #fff !important;
+}
+
+.crm-dashboard__identity-avatar--neutral {
+  background: linear-gradient(145deg, #64748b, #475569) !important;
+  color: #fff !important;
+}
+
+.crm-dashboard__identity-copy {
+  min-width: 0;
+}
+
+.crm-dashboard__identity-topline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.crm-dashboard__role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.crm-dashboard__role-badge--admin {
+  color: #0f766e;
+  background: rgba(13, 148, 136, 0.12);
+  border: 1px solid rgba(13, 148, 136, 0.22);
+}
+
+.crm-dashboard__role-badge--sales {
+  color: #1d4ed8;
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+}
+
+.crm-dashboard__role-badge--neutral {
+  color: #475569;
+  background: rgba(100, 116, 139, 0.12);
+  border: 1px solid rgba(100, 116, 139, 0.18);
+}
+
+.crm-dashboard__permission-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.crm-dashboard__permission-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(226, 232, 240, 0.95);
+  color: var(--dashboard-ink);
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.crm-dashboard__eyebrow,
+.crm-dashboard-panel-heading span {
+  display: inline-flex;
+  margin-bottom: 4px;
+  color: #0d9488;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.crm-dashboard__hero h2,
+.crm-dashboard-panel-heading h3,
+.crm-dashboard-table-card h3 {
+  margin: 0;
+  color: var(--dashboard-ink);
+  font-size: 16px;
+  letter-spacing: -0.03em;
+}
+
+.crm-dashboard__hero p {
+  margin: 5px 0 0;
+  color: var(--dashboard-muted);
+  font-size: 11.5px;
+}
+
+.crm-dashboard__hero-action {
+  border-radius: 999px !important;
+  box-shadow: 0 12px 24px -18px rgba(13, 148, 136, 0.95);
+}
+
+.crm-dashboard__loading {
+  display: grid;
+  place-items: center;
+  min-height: 240px;
+}
+
+.crm-dashboard__section {
+  margin-top: 14px;
+}
+
+.crm-dashboard .ant-row {
+  align-items: stretch;
+}
+
+.crm-dashboard .ant-col {
+  display: flex;
+}
+
+.crm-dashboard-card {
+  position: relative;
+  flex: 1;
+  min-height: 124px;
+  padding: 14px;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 85% 12%, rgba(13, 148, 136, 0.12), transparent 34%),
+    var(--dashboard-panel);
+  box-shadow: 0 14px 30px -28px rgba(15, 23, 42, 0.62);
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.crm-dashboard-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(13, 148, 136, 0.26);
+  box-shadow: 0 18px 36px -30px rgba(15, 23, 42, 0.72);
+}
+
+.crm-dashboard-card--amber {
+  background:
+    radial-gradient(circle at 85% 12%, rgba(245, 158, 11, 0.16), transparent 34%),
+    var(--dashboard-panel);
+}
+
+.crm-dashboard-card--rose {
+  background:
+    radial-gradient(circle at 85% 12%, rgba(244, 63, 94, 0.14), transparent 34%),
+    var(--dashboard-panel);
+}
+
+.crm-dashboard-card--violet {
+  background:
+    radial-gradient(circle at 85% 12%, rgba(139, 92, 246, 0.14), transparent 34%),
+    var(--dashboard-panel);
+}
+
+.crm-dashboard-card__topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.crm-dashboard-card__icon {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  border-radius: 10px;
+  color: #0f766e;
+  background: rgba(13, 148, 136, 0.1);
+}
+
+.crm-dashboard-card__value {
+  margin-top: 12px;
+  color: var(--dashboard-ink);
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.crm-dashboard-card__accent {
+  margin-top: 8px;
+  color: #0d9488;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.crm-dashboard-card__meta {
+  margin-top: 9px;
+  color: var(--dashboard-muted);
+  font-size: 11px;
+}
+
+.crm-dashboard-card__link {
+  height: auto !important;
+  padding: 0 !important;
+  font-size: 12px !important;
+  font-weight: 700;
+}
+
+.crm-dashboard-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.crm-dashboard-funnel,
+.crm-dashboard-table-card {
+  height: 100%;
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.crm-dashboard-followups {
+  width: 100%;
+  min-height: 0;
+  padding: 15px;
+  border-radius: 16px;
+}
+
+.crm-dashboard-funnel__flow {
+  display: grid;
+  gap: 8px;
+}
+
+.crm-dashboard-funnel__stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 108px 1fr 80px 14px;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid transparent;
+  border-radius: 13px;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.crm-dashboard-funnel__stage:hover,
+.crm-dashboard-funnel__stage--active {
+  transform: translateX(2px);
+  border-color: rgba(13, 148, 136, 0.2);
+  background: rgba(13, 148, 136, 0.06);
+}
+
+.crm-dashboard-funnel__label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.crm-dashboard-funnel__label strong {
+  color: var(--dashboard-ink);
+  font-size: 12.5px;
+}
+
+.crm-dashboard-funnel__bar-wrap {
+  height: 24px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(226, 232, 240, 0.58);
+  overflow: hidden;
+}
+
+.crm-dashboard-funnel__bar {
+  height: 100%;
+  border-radius: inherit;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  transition: width 0.35s ease;
+}
+
+.crm-dashboard-funnel__arrow {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.crm-dashboard-funnel__stats {
+  display: grid;
+  gap: 2px;
+  justify-items: end;
+  color: #64748b;
+  font-size: 10px;
+}
+
+.crm-dashboard-funnel__stats strong {
+  color: var(--dashboard-ink);
+  font-size: 11px;
+}
+
+.crm-dashboard-funnel__insights {
+  margin-top: 14px;
+  padding: 13px;
+  border: 1px solid rgba(226, 232, 240, 0.86);
+  border-radius: 14px;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(13, 148, 136, 0.12), transparent 28%),
+    rgba(248, 250, 252, 0.72);
+}
+
+.crm-dashboard-funnel__insight-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.crm-dashboard-funnel__insight-heading span {
+  display: block;
+  color: #0d9488;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.crm-dashboard-funnel__insight-heading h4 {
+  margin: 3px 0 0;
+  color: var(--dashboard-ink);
+  font-size: 14px;
+}
+
+.crm-dashboard-funnel__insight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.crm-dashboard-funnel__insight-grid div {
+  padding: 9px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.crm-dashboard-funnel__insight-grid span {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.crm-dashboard-funnel__insight-grid strong {
+  display: block;
+  margin-top: 3px;
+  color: var(--dashboard-ink);
+  font-size: 14px;
+}
+
+.crm-dashboard-funnel__lead-list {
+  display: grid;
+  gap: 7px;
+  margin-top: 10px;
+}
+
+.crm-dashboard-funnel__lead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 9px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.62);
+}
+
+.crm-dashboard-funnel__lead span {
+  color: var(--dashboard-ink);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.crm-dashboard-funnel__lead small,
+.crm-dashboard-funnel__empty {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.crm-dashboard-funnel__empty {
+  padding: 10px;
+  border: 1px dashed rgba(148, 163, 184, 0.55);
+  border-radius: 11px;
+  text-align: center;
+}
+
+.crm-dashboard-funnel__kanban {
+  margin-top: 10px;
+  border-radius: 999px !important;
+  font-weight: 700;
+}
+
+.crm-dashboard-side-stack {
+  display: grid;
+  align-self: stretch;
+  grid-template-rows: 1fr 0.82fr 1.08fr;
+  width: 100%;
+  height: 100%;
+  gap: 12px;
+}
+
+.crm-dashboard-hot-meter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+  padding: 14px;
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 82% 16%, rgba(245, 158, 11, 0.17), transparent 32%),
+    var(--dashboard-panel);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.crm-dashboard-hot-meter:hover,
+.crm-dashboard-completion-meter:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 34px -30px rgba(15, 23, 42, 0.78);
+}
+
+.crm-dashboard-hot-meter__body {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  align-items: center;
+  gap: 13px;
+}
+
+.crm-dashboard-hot-meter__dial {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 78px;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at center, var(--dashboard-panel) 0 55%, transparent 56%),
+    conic-gradient(#f97316 var(--hot-meter-percent), rgba(226, 232, 240, 0.82) 0);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.58),
+    0 12px 24px -22px rgba(249, 115, 22, 0.85);
+  animation: hotMeterPop 0.55s ease both, hotMeterGlow 2.8s ease-in-out infinite;
+  transition: transform 0.25s ease;
+}
+
+.crm-dashboard-hot-meter:hover .crm-dashboard-hot-meter__dial {
+  transform: scale(1.04) rotate(2deg);
+}
+
+.crm-dashboard-hot-meter__dial::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(245, 158, 11, 0.16);
+  border-radius: inherit;
+}
+
+.crm-dashboard-hot-meter__dial span {
+  position: relative;
+  z-index: 1;
+  color: var(--dashboard-ink);
+  font-size: 20px;
+  font-weight: 850;
+  letter-spacing: -0.05em;
+}
+
+.crm-dashboard-hot-meter__body strong {
+  display: block;
+  color: var(--dashboard-ink);
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+.crm-dashboard-hot-meter__body p {
+  margin: 6px 0 0;
+  color: var(--dashboard-muted);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.crm-dashboard-completion-meter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+  padding: 14px;
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 82% 16%, rgba(34, 197, 94, 0.14), transparent 32%),
+    var(--dashboard-panel);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.crm-dashboard-completion-meter__body {
+  display: grid;
+  gap: 10px;
+}
+
+.crm-dashboard-completion-meter__bar {
+  height: 12px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(226, 232, 240, 0.76);
+  overflow: hidden;
+}
+
+.crm-dashboard-completion-meter__bar span {
+  display: block;
+  height: 100%;
+  min-width: 6px;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #22c55e, #14b8a6);
+  box-shadow: 0 8px 18px -12px rgba(34, 197, 94, 0.9);
+  animation: completionBarGrow 0.7s ease both, completionBarSheen 2.4s ease-in-out infinite;
+  transform-origin: left center;
+  transition: width 0.35s ease, filter 0.22s ease;
+}
+
+.crm-dashboard-completion-meter:hover .crm-dashboard-completion-meter__bar span {
+  filter: brightness(1.08);
+}
+
+.crm-dashboard-completion-meter__stats strong {
+  display: block;
+  color: var(--dashboard-ink);
+  font-size: 13px;
+}
+
+.crm-dashboard-completion-meter__stats p {
+  margin: 5px 0 0;
+  color: var(--dashboard-muted);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.crm-dashboard-followups {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 82% 14%, rgba(244, 63, 94, 0.13), transparent 30%),
+    var(--dashboard-panel);
+}
+
+.crm-dashboard-followups__alert {
+  display: grid;
+  place-items: center;
+  min-width: 23px;
+  height: 23px;
+  padding: 0 7px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  background: #ef4444;
+  box-shadow: 0 8px 18px -12px rgba(239, 68, 68, 0.95);
+}
+
+.crm-dashboard-followups__number {
+  color: var(--dashboard-ink);
+  font-size: 34px;
+  font-weight: 850;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.crm-dashboard-followups p {
+  margin: 8px 0 12px;
+  color: var(--dashboard-muted);
+  font-size: 11.5px;
+}
+
+.crm-dashboard-followups__split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 7px;
+  padding: 9px 10px;
+  border-radius: 11px;
+  color: #475569;
+  background: rgba(241, 245, 249, 0.72);
+}
+
+.crm-dashboard-followups__split strong {
+  color: var(--dashboard-ink);
+}
+
+.crm-dashboard-followups__split--danger {
+  color: #b91c1c;
+  background: rgba(254, 226, 226, 0.82);
+}
+
+.crm-dashboard-followups__split--danger strong {
+  color: #dc2626;
+}
+
+.crm-dashboard-followups__button {
+  margin-top: auto;
+  border-radius: 999px !important;
+}
+
+.crm-dashboard-table-card h3 {
+  margin-bottom: 12px;
+  padding: 0 4px;
+}
+
+@keyframes hotMeterPop {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes hotMeterGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0 rgba(249, 115, 22, 0));
+  }
+  50% {
+    filter: drop-shadow(0 0 10px rgba(249, 115, 22, 0.18));
+  }
+}
+
+@keyframes completionBarGrow {
+  from {
+    transform: scaleX(0.1);
+    opacity: 0.7;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes completionBarSheen {
+  0%,
+  100% {
+    box-shadow: 0 8px 18px -12px rgba(34, 197, 94, 0.9);
+  }
+  50% {
+    box-shadow: 0 8px 18px -12px rgba(34, 197, 94, 0.9), 0 0 12px rgba(20, 184, 166, 0.2);
+  }
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard {
+  --dashboard-ink: var(--crm-dark-text);
+  --dashboard-muted: var(--crm-dark-text-secondary);
+  --dashboard-panel: var(--crm-dark-card);
+  --dashboard-border: var(--crm-dark-border);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__hero,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-card,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-followups {
+  background:
+    radial-gradient(circle at 82% 12%, rgba(108, 99, 255, 0.12), transparent 34%),
+    linear-gradient(145deg, rgba(26, 29, 39, 0.98), rgba(19, 21, 28, 0.92));
+  border-color: var(--dashboard-border);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__role-badge--admin {
+  color: #5eead4;
+  background: rgba(13, 148, 136, 0.16);
+  border-color: rgba(45, 212, 191, 0.24);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__role-badge--sales {
+  color: #93c5fd;
+  background: rgba(37, 99, 235, 0.16);
+  border-color: rgba(96, 165, 250, 0.24);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__permission-chip {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--dashboard-border);
+  color: var(--dashboard-ink);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__identity-avatar {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__eyebrow,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-panel-heading span,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-card__accent,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__insight-heading span {
+  color: var(--crm-dark-primary-glow);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__hero-action,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__kanban,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-followups__button {
+  background: var(--crm-dark-gradient) !important;
+  border-color: transparent !important;
+  border-radius: 8px !important;
+  color: #0F1117 !important;
+  box-shadow: 0 12px 28px -18px rgba(0, 212, 170, 0.55) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard__hero-action:hover,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__kanban:hover,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-followups__button:hover {
+  background: linear-gradient(135deg, #33E0BE 0%, #8B84FF 100%) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__bar-wrap,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-followups__split {
+  background: rgba(42, 45, 62, 0.72);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__stage:hover,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__stage--active {
+  border-color: rgba(0, 212, 170, 0.45);
+  background: rgba(0, 212, 170, 0.1);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__insights {
+  border-color: var(--crm-dark-border);
+  background:
+    radial-gradient(circle at 88% 18%, rgba(108, 99, 255, 0.12), transparent 28%),
+    rgba(26, 29, 39, 0.82);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__insight-grid div,
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-funnel__lead {
+  background: rgba(42, 45, 62, 0.72);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-hot-meter {
+  background:
+    radial-gradient(circle at 82% 16%, rgba(255, 107, 53, 0.16), transparent 32%),
+    var(--crm-dark-card);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-completion-meter {
+  background:
+    radial-gradient(circle at 82% 16%, rgba(0, 229, 160, 0.12), transparent 32%),
+    var(--crm-dark-card);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-completion-meter__bar {
+  background: rgba(42, 45, 62, 0.9);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-hot-meter__dial {
+  background:
+    radial-gradient(circle at center, var(--crm-dark-card) 0 55%, transparent 56%),
+    conic-gradient(var(--crm-dark-warning) var(--hot-meter-percent), rgba(30, 30, 46, 0.92) 0);
+}
+
+.erp-app-shell.erp-app-shell--dark .crm-dashboard-followups__split--danger {
+  background: rgba(239, 68, 68, 0.14);
+  color: var(--crm-dark-danger);
+}
+
+@media (max-width: 768px) {
+  .crm-dashboard__hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .crm-dashboard__identity {
+    align-items: center;
+  }
+
+  .crm-dashboard__hero-action {
+    width: 100%;
+  }
+
+  .crm-dashboard-funnel__stage {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  .crm-dashboard-funnel__stats {
+    justify-items: start;
+  }
+
+  .crm-dashboard-funnel__insight-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .crm-dashboard-side-stack {
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  .crm-dashboard-hot-meter__body {
+    grid-template-columns: 74px 1fr;
+  }
+
+  .crm-dashboard-hot-meter__dial {
+    width: 68px;
+    height: 68px;
+  }
+
+  .crm-dashboard-funnel__arrow {
+    display: none;
+  }
+}
+
+@keyframes shellFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,25 @@
+/**
+ * Global UI scale (~90%) at browser zoom 100%.
+ * Uses CSS zoom (Chromium, Edge, Safari). Layout and typography scale together,
+ * matching the look of 90% browser zoom without changing browser settings.
+ */
+:root {
+  --crm-ui-scale: 0.9;
+}
+
+html {
+  zoom: var(--crm-ui-scale);
+}
+
+/* Keep full-height shells from leaving a gap under the scaled viewport */
+@supports (zoom: 1) {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    min-height: calc(100vh / var(--crm-ui-scale));
+  }
+}

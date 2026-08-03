@@ -1,0 +1,1016 @@
+.ant-layout {
+  /* background: #ffffff !important; */
+}
+
+.site-layout .site-layout-background {
+  background: #fff;
+}
+
+[data-theme='dark'] .site-layout .site-layout-background {
+  background: #0F1117;
+}
+
+.headerIcon .ant-dropdown-menu {
+  border-radius: 6px;
+  background: none;
+  padding: 0;
+  box-shadow: none;
+}
+
+.headerIcon .ant-dropdown-menu-item:hover,
+.headerIcon .ant-dropdown-menu-item.ant-dropdown-menu-item-active {
+  background: none;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+.login-form button[type='submit'] {
+  margin-bottom: 20px;
+}
+
+.login-form-forgot {
+  float: right;
+}
+
+.login-form-button {
+  width: 100%;
+}
+
+.ant-table-thead>tr>th {
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.01em;
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+  background: rgba(248, 250, 252, 0.78) !important;
+}
+
+.crm-data-table .ant-table-thead > tr > th {
+  font-weight: 700 !important;
+  font-size: 13.5px !important;
+  white-space: nowrap;
+}
+
+.crm-data-table .ant-table-column-sorters {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+}
+
+.crm-data-table .ant-table-column-sorter {
+  margin-inline-start: 4px;
+}
+
+.crm-data-table .ant-table-column-sorter-up,
+.crm-data-table .ant-table-column-sorter-down {
+  font-size: 11px;
+  color: rgba(0, 0, 0, 0.35);
+}
+
+.crm-data-table .ant-table-column-sorter-up.active,
+.crm-data-table .ant-table-column-sorter-down.active {
+  color: #1677ff;
+}
+
+.ant-table-tbody>tr>td {
+  font-size: 12.5px;
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+}
+
+.ant-typography strong {
+  font-weight: 700;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700 !important;
+  letter-spacing: -0.02em;
+}
+
+.ant-menu-inline {
+  padding-bottom: 18px;
+}
+
+.tabContent .ant-tabs-right>.ant-tabs-content-holder,
+.tabContent .ant-tabs-right>div>.ant-tabs-content-holder {
+  border-right: none;
+}
+
+.tabContent .ant-tabs .ant-tabs-tab+.ant-tabs-tab {
+  margin: 0;
+}
+
+.ant-select-show-search:where(.css-dev-only-do-not-override-2q8sxy).ant-select:not(.ant-select-customize-input) .ant-select-selector {
+  cursor: pointer;
+}
+
+.ant-menu-item {
+  height: 32px !important;
+  margin-inline: 7px !important;
+  width: calc(100% - 14px) !important;
+}
+
+.ant-menu-item-selected {
+  font-weight: 600;
+}
+
+.ant-card .ant-card-head {
+  min-height: 44px;
+  padding-inline: 16px;
+}
+
+.ant-card .ant-card-head-title {
+  font-size: 14px;
+  padding-block: 10px;
+}
+
+.ant-card .ant-card-body {
+  padding: 16px !important;
+}
+
+.ant-form-item {
+  margin-bottom: 14px;
+}
+
+.ant-form-item-label>label {
+  font-size: 12.5px;
+  height: 28px;
+}
+
+.ant-input,
+.ant-input-number,
+.ant-select-selector,
+.ant-picker,
+.ant-btn {
+  font-size: 12.5px !important;
+}
+
+.ant-modal .ant-modal-title {
+  font-size: 15px;
+}
+
+.ant-modal .ant-modal-body {
+  padding-top: 10px;
+}
+
+.dark .ant-layout,
+.dark .ant-layout-content {
+  background: transparent !important;
+}
+
+.dark .ant-table-wrapper,
+.dark .ant-table,
+.dark .ant-table-container,
+.dark .ant-table-content,
+.dark .ant-table-tbody>tr>td {
+  background: #1A1D27 !important;
+  color: #E8EAF0 !important;
+}
+
+.dark .ant-table-thead>tr>th {
+  background: linear-gradient(180deg, #222532 0%, #13151C 100%) !important;
+  border-color: #2A2D3E !important;
+  border-bottom: 1px solid rgba(0, 212, 170, 0.35) !important;
+  color: #E8EAF0 !important;
+  font-weight: 700 !important;
+  font-size: 12px !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.dark .ant-table-thead > tr > th.ant-table-cell::before {
+  background: rgba(0, 212, 170, 0.22) !important;
+}
+
+.dark .ant-table-thead > tr > th.ant-table-column-sort {
+  background: linear-gradient(180deg, rgba(0, 212, 170, 0.1) 0%, #13151C 100%) !important;
+}
+
+.dark .ant-table-thead .ant-table-column-sorters {
+  color: #E8EAF0 !important;
+}
+
+.dark .ant-table-thead .anticon {
+  color: #6C63FF !important;
+}
+
+.dark .ant-table-tbody>tr>td {
+  border-color: #2A2D3E !important;
+}
+
+.dark .ant-table-tbody>tr:hover>td {
+  background: rgba(0, 212, 170, 0.08) !important;
+}
+
+.dark .ant-card,
+.dark .ant-modal-content,
+.dark .ant-drawer-content,
+.dark .ant-dropdown-menu,
+.dark .ant-select-dropdown,
+.dark .ant-picker-dropdown .ant-picker-panel-container {
+  background: #1A1D27 !important;
+  border-color: #2A2D3E !important;
+}
+
+.dark .ant-card-head,
+.dark .ant-modal-header,
+.dark .ant-drawer-header {
+  background: #1A1D27 !important;
+  border-color: #2A2D3E !important;
+}
+
+.dark .ant-card-head-title,
+.dark .ant-modal-title,
+.dark .ant-drawer-title,
+.dark h1,
+.dark h2,
+.dark h3,
+.dark h4,
+.dark h5,
+.dark h6 {
+  color: #E8EAF0 !important;
+}
+
+.dark .ant-typography,
+.dark .ant-form-item-label>label,
+.dark .ant-empty-description,
+.dark .ant-table-tbody > tr > td.ant-table-cell {
+  color: #8B8FA8;
+}
+
+/* Header cells stay bright (overrides generic cell tone). */
+.dark .ant-table-thead > tr > th.ant-table-cell {
+  color: #E8EAF0 !important;
+}
+
+.dark .ant-input,
+.dark .ant-input-number,
+.dark .ant-input-number-input,
+.dark .ant-select-selector,
+.dark .ant-picker {
+  background: #13151C !important;
+  border-color: #2A2D3E !important;
+  color: #E8EAF0 !important;
+}
+
+.dark .ant-input::placeholder,
+.dark .ant-select-selection-placeholder,
+.dark .ant-picker-input>input::placeholder {
+  color: #5C6078 !important;
+}
+
+.dark .ant-input:hover,
+.dark .ant-input:focus,
+.dark .ant-input-focused,
+.dark .ant-input-number:hover,
+.dark .ant-input-number-focused,
+.dark .ant-select-selector:hover,
+.dark .ant-picker:hover,
+.dark .ant-picker-focused {
+  border-color: #00D4AA !important;
+  box-shadow: 0 0 0 3px rgba(0, 212, 170, 0.14) !important;
+}
+
+.dark .ant-btn-primary {
+  background: #00D4AA !important;
+  border-color: #00D4AA !important;
+  border-radius: 8px !important;
+  color: #0F1117 !important;
+  box-shadow: 0 10px 22px -16px rgba(0, 212, 170, 0.65) !important;
+}
+
+.dark .ant-btn-primary:not(:disabled):hover {
+  background: #33E0BE !important;
+  border-color: #33E0BE !important;
+}
+
+.dark .ant-tag {
+  border-radius: 6px;
+}
+
+/*
+ * Dark table *column header* row only: Ant Design’s hashed `.css-dev-only…`
+ * wrappers beat `.dark .ant-table-thead` unless specificity is raised here.
+ * Keeps tbody, pagination, and card chrome unchanged.
+ */
+html.dark .ant-table-wrapper .ant-table-thead > tr > th,
+html.dark .ant-table-wrapper .ant-table-thead > tr > th.ant-table-cell,
+html.dark .ant-table-sticky-holder .ant-table-thead > tr > th,
+html.dark .ant-table-sticky-holder .ant-table-thead > tr > th.ant-table-cell {
+  background: linear-gradient(180deg, #222532 0%, #1A1D27 100%) !important;
+  background-color: #1A1D27 !important;
+  border-color: #2A2D3E !important;
+  border-bottom: 1px solid rgba(0, 212, 170, 0.35) !important;
+  color: #E8EAF0 !important;
+  font-weight: 700 !important;
+  font-size: 12px !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+html.dark .ant-table-wrapper .ant-table-thead > tr > th.ant-table-column-sort,
+html.dark .ant-table-sticky-holder .ant-table-thead > tr > th.ant-table-column-sort {
+  background: linear-gradient(180deg, rgba(0, 212, 170, 0.1) 0%, #1A1D27 100%) !important;
+  background-color: #1A1D27 !important;
+}
+
+html.dark .ant-table-wrapper .ant-table-thead > tr > th.ant-table-cell::before,
+html.dark .ant-table-sticky-holder .ant-table-thead > tr > th.ant-table-cell::before {
+  background-color: #2A2D3E !important;
+}
+
+html.dark .ant-table-wrapper .ant-table-thead .ant-table-column-sorters,
+html.dark .ant-table-sticky-holder .ant-table-thead .ant-table-column-sorters {
+  color: #E8EAF0 !important;
+}
+
+html.dark .ant-table-wrapper .ant-table-thead .anticon,
+html.dark .ant-table-sticky-holder .ant-table-thead .anticon {
+  color: #6C63FF !important;
+}
+
+html.dark .crm-data-table .ant-table-column-sorter-up,
+html.dark .crm-data-table .ant-table-column-sorter-down {
+  color: rgba(139, 143, 168, 0.65) !important;
+}
+
+html.dark .crm-data-table .ant-table-column-sorter-up.active,
+html.dark .crm-data-table .ant-table-column-sorter-down.active {
+  color: #00D4AA !important;
+}
+
+html.dark .ant-table-header {
+  background: transparent !important;
+}
+
+html.dark .ant-table-header table {
+  background: transparent !important;
+}
+
+html.dark .ant-table-sticky-holder {
+  background: #1A1D27 !important;
+}
+
+/* Scroll-x: trailing “scrollbar” gutter cell in the header row */
+html.dark .ant-table-thead > tr > th.ant-table-cell-scrollbar,
+html.dark .ant-table-sticky-holder .ant-table-thead > tr > th.ant-table-cell-scrollbar {
+  background: #1A1D27 !important;
+  border-color: #2A2D3E !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 768px) {
+  .tabContent .ant-tabs-right>.ant-tabs-content-holder>.ant-tabs-content>.ant-tabs-tabpane {
+    padding-right: 0;
+    margin-top: 30px;
+  }
+
+  .tabContent .ant-tabs {
+    display: block;
+  }
+}
+
+/* ─── Search bars: single shell (no nested inner box) ─── */
+
+/* Light — page header list search */
+.erp-app-shell:not(.erp-app-shell--dark) .ant-page-header .ant-input-affix-wrapper {
+  background: #ffffff !important;
+  border: 1px solid rgba(148, 163, 184, 0.4) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.erp-app-shell:not(.erp-app-shell--dark) .ant-page-header .ant-input-affix-wrapper:hover,
+.erp-app-shell:not(.erp-app-shell--dark) .ant-page-header .ant-input-affix-wrapper-focused {
+  border-color: rgba(13, 148, 136, 0.55) !important;
+  box-shadow: 0 0 0 2px rgba(13, 148, 136, 0.1) !important;
+}
+
+.erp-app-shell:not(.erp-app-shell--dark) .ant-page-header .ant-input-affix-wrapper > input.ant-input {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.erp-app-shell:not(.erp-app-shell--dark) .ant-page-header .ant-input:not(.ant-input-affix-wrapper input) {
+  background: #ffffff !important;
+  border: 1px solid rgba(148, 163, 184, 0.4) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+.erp-app-shell:not(.erp-app-shell--dark) .ant-page-header .ant-input:not(.ant-input-affix-wrapper input):hover,
+.erp-app-shell:not(.erp-app-shell--dark) .ant-page-header .ant-input:not(.ant-input-affix-wrapper input):focus {
+  border-color: rgba(13, 148, 136, 0.55) !important;
+  box-shadow: 0 0 0 2px rgba(13, 148, 136, 0.1) !important;
+}
+
+.erp-app-shell:not(.erp-app-shell--dark) .ant-select-show-search:not(.ant-select-disabled) .ant-select-selector {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(241, 245, 249, 0.92)) !important;
+  border-color: rgba(148, 163, 184, 0.38) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -1px 0 rgba(148, 163, 184, 0.08) !important;
+}
+
+.erp-app-shell:not(.erp-app-shell--dark) .ant-select-show-search:not(.ant-select-disabled):hover .ant-select-selector,
+.erp-app-shell:not(.erp-app-shell--dark) .ant-select-show-search.ant-select-focused:not(.ant-select-disabled) .ant-select-selector {
+  border-color: rgba(13, 148, 136, 0.45) !important;
+  box-shadow: 0 0 0 2px rgba(13, 148, 136, 0.1) !important;
+}
+
+.erp-app-shell:not(.erp-app-shell--dark) .ant-select-auto-complete:not(:has(.header-search)) .ant-input-affix-wrapper {
+  background: #ffffff !important;
+  border: 1px solid rgba(148, 163, 184, 0.4) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+.erp-app-shell:not(.erp-app-shell--dark) .ant-select-auto-complete:not(:has(.header-search)) .ant-input-affix-wrapper > input.ant-input {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.erp-app-shell:not(.erp-app-shell--dark) .ant-select-auto-complete:not(:has(.header-search)) .ant-input-affix-wrapper:hover,
+.erp-app-shell:not(.erp-app-shell--dark) .ant-select-auto-complete:not(:has(.header-search)) .ant-input-affix-wrapper-focused {
+  border-color: rgba(13, 148, 136, 0.55) !important;
+  box-shadow: 0 0 0 2px rgba(13, 148, 136, 0.1) !important;
+}
+
+.erp-app-shell:not(.erp-app-shell--dark) .ant-drawer .ant-select-selection-placeholder .anticon,
+.erp-app-shell:not(.erp-app-shell--dark) .ant-select-auto-complete .ant-input-suffix .anticon {
+  color: rgba(13, 148, 136, 0.65) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-select-show-search:not(.ant-select-disabled) .ant-select-selector,
+html.dark .ant-select-show-search:not(.ant-select-disabled) .ant-select-selector {
+  background: linear-gradient(135deg, #1A1D27 0%, #13151C 100%) !important;
+  border-color: #2A2D3E !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.16) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-select-show-search:not(.ant-select-disabled):hover .ant-select-selector,
+.erp-app-shell.erp-app-shell--dark .ant-select-show-search.ant-select-focused:not(.ant-select-disabled) .ant-select-selector,
+html.dark .ant-select-show-search:not(.ant-select-disabled):hover .ant-select-selector,
+html.dark .ant-select-show-search.ant-select-focused:not(.ant-select-disabled) .ant-select-selector {
+  border-color: rgba(0, 212, 170, 0.45) !important;
+  box-shadow: 0 0 0 2px rgba(0, 212, 170, 0.1) !important;
+}
+
+/* Dark — page header list search */
+.erp-app-shell.erp-app-shell--dark .ant-page-header .ant-input-affix-wrapper,
+html.dark .ant-page-header .ant-input-affix-wrapper {
+  background: #1A1D27 !important;
+  border: 1px solid #2A2D3E !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-page-header .ant-input-affix-wrapper:hover,
+.erp-app-shell.erp-app-shell--dark .ant-page-header .ant-input-affix-wrapper-focused,
+html.dark .ant-page-header .ant-input-affix-wrapper:hover,
+html.dark .ant-page-header .ant-input-affix-wrapper-focused {
+  border-color: rgba(0, 212, 170, 0.5) !important;
+  box-shadow: 0 0 0 2px rgba(0, 212, 170, 0.1) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-page-header .ant-input-affix-wrapper > input.ant-input,
+html.dark .ant-page-header .ant-input-affix-wrapper > input.ant-input {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #E8EAF0 !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-page-header .ant-input:not(.ant-input-affix-wrapper input),
+html.dark .ant-page-header .ant-input:not(.ant-input-affix-wrapper input) {
+  background: #1A1D27 !important;
+  border: 1px solid #2A2D3E !important;
+  border-radius: 8px !important;
+  color: #E8EAF0 !important;
+  box-shadow: none !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-page-header .ant-input:not(.ant-input-affix-wrapper input):hover,
+.erp-app-shell.erp-app-shell--dark .ant-page-header .ant-input:not(.ant-input-affix-wrapper input):focus,
+html.dark .ant-page-header .ant-input:not(.ant-input-affix-wrapper input):hover,
+html.dark .ant-page-header .ant-input:not(.ant-input-affix-wrapper input):focus {
+  border-color: rgba(0, 212, 170, 0.5) !important;
+  box-shadow: 0 0 0 2px rgba(0, 212, 170, 0.1) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-page-header .ant-input::placeholder,
+html.dark .ant-page-header .ant-input::placeholder {
+  color: #5C6078 !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-select-auto-complete:not(:has(.header-search)) .ant-input-affix-wrapper,
+html.dark .ant-select-auto-complete:not(:has(.header-search)) .ant-input-affix-wrapper {
+  background: #1A1D27 !important;
+  border: 1px solid #2A2D3E !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-select-auto-complete:not(:has(.header-search)) .ant-input-affix-wrapper > input.ant-input,
+html.dark .ant-select-auto-complete:not(:has(.header-search)) .ant-input-affix-wrapper > input.ant-input {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #E8EAF0 !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-select-auto-complete:not(:has(.header-search)) .ant-input-affix-wrapper:hover,
+.erp-app-shell.erp-app-shell--dark .ant-select-auto-complete:not(:has(.header-search)) .ant-input-affix-wrapper-focused,
+html.dark .ant-select-auto-complete:not(:has(.header-search)) .ant-input-affix-wrapper:hover,
+html.dark .ant-select-auto-complete:not(:has(.header-search)) .ant-input-affix-wrapper-focused {
+  border-color: rgba(0, 212, 170, 0.5) !important;
+  box-shadow: 0 0 0 2px rgba(0, 212, 170, 0.1) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-drawer .ant-select-selection-placeholder .anticon,
+.erp-app-shell.erp-app-shell--dark .ant-select-auto-complete .ant-input-suffix .anticon,
+.erp-app-shell.erp-app-shell--dark .ant-page-header .ant-input-clear-icon,
+html.dark .ant-drawer .ant-select-selection-placeholder .anticon,
+html.dark .ant-select-auto-complete .ant-input-suffix .anticon,
+html.dark .ant-page-header .ant-input-clear-icon {
+  color: #8B8FA8 !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-drawer .ant-select-show-search:hover .ant-select-selection-placeholder .anticon,
+.erp-app-shell.erp-app-shell--dark .ant-select-auto-complete:hover .ant-input-suffix .anticon,
+.erp-app-shell.erp-app-shell--dark .ant-page-header .ant-input-clear-icon:hover,
+html.dark .ant-drawer .ant-select-show-search:hover .ant-select-selection-placeholder .anticon,
+html.dark .ant-select-auto-complete:hover .ant-input-suffix .anticon,
+html.dark .ant-page-header .ant-input-clear-icon:hover {
+  color: #00D4AA !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-select-dropdown .ant-select-item-option-active,
+.erp-app-shell.erp-app-shell--dark .ant-select-dropdown .ant-select-item-option-selected,
+html.dark .ant-select-dropdown .ant-select-item-option-active,
+html.dark .ant-select-dropdown .ant-select-item-option-selected {
+  background: rgba(0, 212, 170, 0.1) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-select-dropdown .ant-select-item-option-selected,
+html.dark .ant-select-dropdown .ant-select-item-option-selected {
+  color: #00D4AA !important;
+  font-weight: 600;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-select-dropdown .ant-select-item,
+html.dark .ant-select-dropdown .ant-select-item {
+  color: #E8EAF0;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-select-dropdown .ant-select-item-option:hover,
+html.dark .ant-select-dropdown .ant-select-item-option:hover {
+  background: rgba(108, 99, 255, 0.1) !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-input-clear-icon,
+.erp-app-shell.erp-app-shell--dark .ant-select-clear,
+html.dark .ant-input-clear-icon,
+html.dark .ant-select-clear {
+  color: #8B8FA8 !important;
+}
+
+.erp-app-shell.erp-app-shell--dark .ant-input-clear-icon:hover,
+.erp-app-shell.erp-app-shell--dark .ant-select-clear:hover,
+html.dark .ant-input-clear-icon:hover,
+html.dark .ant-select-clear:hover {
+  color: #00D4AA !important;
+}
+
+/* ─── List page toolbar (Leads, etc.) ─── */
+.crm-list-page-header.ant-page-header {
+  padding-inline: 0;
+}
+
+.crm-list-page-header .ant-page-header-heading {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.crm-list-page-header .ant-page-header-heading-left {
+  flex: 0 0 auto;
+  min-width: 0;
+}
+
+.crm-list-page-header .ant-page-header-heading-title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+
+.crm-list-page-header .ant-page-header-heading-extra {
+  margin: 0;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.crm-list-page-header--lead .ant-page-header-heading {
+  flex-wrap: wrap;
+  align-items: flex-start;
+  row-gap: 12px;
+}
+
+.crm-list-page-header--lead .ant-page-header-heading-extra {
+  flex: 1 1 100%;
+  max-width: 100%;
+}
+
+.crm-list-toolbar {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Lead list: compact search + controls on one row */
+.crm-list-toolbar--lead {
+  overflow: visible;
+  padding: 4px 0 2px;
+}
+
+.crm-list-toolbar--lead .crm-list-toolbar__controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  width: 100%;
+}
+
+.crm-list-toolbar--lead .crm-list-toolbar__search {
+  flex: 0 0 auto;
+  width: 250px;
+  min-width: 250px;
+  max-width: 250px;
+  align-self: center;
+}
+
+.crm-list-toolbar--lead .crm-list-toolbar__search .ant-input {
+  font-size: 13px;
+}
+
+.crm-list-toolbar--lead .crm-list-toolbar__search.ant-input-affix-wrapper {
+  display: inline-flex !important;
+  align-items: center !important;
+  height: 32px !important;
+  min-height: 32px !important;
+  max-height: 32px !important;
+  padding: 0 10px !important;
+  line-height: 32px !important;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.crm-list-toolbar--lead .crm-list-toolbar__search.ant-input-affix-wrapper .ant-input {
+  height: 30px !important;
+  line-height: 30px !important;
+  padding: 0 !important;
+}
+
+html.dark .crm-list-toolbar--lead .crm-list-toolbar__search.ant-input-affix-wrapper,
+.erp-app-shell--dark .crm-list-toolbar--lead .crm-list-toolbar__search.ant-input-affix-wrapper {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.crm-list-toolbar__controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  width: 100%;
+}
+
+.crm-list-toolbar__controls-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-left: 0;
+  width: 100%;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.crm-list-toolbar__filters {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.crm-list-toolbar__filter {
+  min-width: 128px;
+  max-width: 168px;
+}
+
+.crm-list-toolbar__filter--dispo {
+  min-width: 140px;
+  max-width: 180px;
+}
+
+.crm-list-toolbar__filter--salesperson {
+  min-width: 152px;
+  max-width: 200px;
+}
+
+.crm-list-toolbar--lead .crm-list-toolbar__filter .ant-select-selector {
+  height: 32px !important;
+}
+
+.crm-list-toolbar__clear-filters {
+  flex-shrink: 0;
+  height: 32px !important;
+  padding-inline: 10px !important;
+  font-size: 13px;
+}
+
+.crm-list-toolbar__view {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  flex: 0 0 auto;
+  min-width: 0;
+}
+
+.crm-list-toolbar--lead .crm-list-toolbar__sort {
+  width: 152px;
+  min-width: 132px;
+  max-width: 168px;
+}
+
+.crm-list-toolbar--lead .crm-list-toolbar__sort .ant-select-selector {
+  padding-inline: 10px !important;
+}
+
+.crm-list-toolbar__page-size-wrap {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  height: 32px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  background: #fff;
+  overflow: hidden;
+}
+
+html.dark .crm-list-toolbar__page-size-wrap,
+.erp-app-shell--dark .crm-list-toolbar__page-size-wrap {
+  background: #141414;
+  border-color: #424242;
+}
+
+.crm-list-toolbar__page-size-input {
+  width: 52px;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+
+.crm-list-toolbar__page-size-input .ant-input-number-input {
+  height: 30px;
+  padding: 0 8px;
+  text-align: center;
+}
+
+.crm-list-toolbar__page-size-label {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.45);
+  white-space: nowrap;
+  padding-right: 2px;
+  user-select: none;
+}
+
+html.dark .crm-list-toolbar__page-size-label,
+.erp-app-shell--dark .crm-list-toolbar__page-size-label {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.crm-list-toolbar__page-size-preset {
+  height: 30px !important;
+  width: 28px !important;
+  min-width: 28px !important;
+  padding: 0 !important;
+  border: none !important;
+  border-left: 1px solid #d9d9d9 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+html.dark .crm-list-toolbar__page-size-preset,
+.erp-app-shell--dark .crm-list-toolbar__page-size-preset {
+  border-left-color: #424242 !important;
+}
+
+.crm-list-toolbar__divider {
+  height: 28px;
+  margin: 0;
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+html.dark .crm-list-toolbar__divider,
+.erp-app-shell--dark .crm-list-toolbar__divider {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.crm-list-toolbar--lead .crm-list-toolbar__actions {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+
+.crm-list-toolbar--lead .crm-list-toolbar__actions .ant-btn {
+  height: 32px;
+  border-radius: 8px;
+}
+
+.crm-list-toolbar--lead .crm-list-toolbar__sort .ant-select-selector {
+  height: 32px !important;
+}
+
+.crm-list-toolbar--lead .crm-list-toolbar__assign-btn {
+  font-weight: 600;
+}
+
+html.dark .crm-list-toolbar--lead,
+.erp-app-shell--dark .crm-list-toolbar--lead {
+  background: transparent;
+}
+
+.crm-list-toolbar__search {
+  flex: 0 1 200px;
+  width: 200px;
+  min-width: 160px;
+  max-width: 240px;
+  height: 36px;
+}
+
+.crm-list-toolbar__search-icon {
+  color: rgba(0, 0, 0, 0.35);
+}
+
+html.dark .crm-list-toolbar__search-icon,
+.erp-app-shell--dark .crm-list-toolbar__search-icon {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.crm-list-toolbar__actions {
+  flex: 0 0 auto;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.crm-list-toolbar__actions .ant-btn {
+  height: 36px;
+}
+
+.crm-list-toolbar:not(.crm-list-toolbar--lead) .crm-list-toolbar__sort {
+  min-width: 152px;
+  max-width: min(200px, 42vw);
+}
+
+
+@media (max-width: 768px) {
+  .crm-list-toolbar:not(.crm-list-toolbar--lead) {
+    flex-wrap: wrap;
+  }
+
+  .crm-list-toolbar--lead .crm-list-toolbar__controls-row {
+    gap: 8px;
+  }
+
+  .crm-list-toolbar--lead .crm-list-toolbar__search {
+    flex: 1 1 100%;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+  }
+
+  .crm-list-toolbar--lead .crm-list-toolbar__controls-right {
+    flex-wrap: wrap;
+    flex: 1 1 100%;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .crm-list-toolbar--lead .crm-list-toolbar__filters {
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .crm-list-toolbar--lead .crm-list-toolbar__filter,
+  .crm-list-toolbar--lead .crm-list-toolbar__filter--dispo,
+  .crm-list-toolbar--lead .crm-list-toolbar__filter--salesperson {
+    flex: 1 1 calc(50% - 4px);
+    max-width: none;
+    min-width: 0;
+  }
+
+  .crm-list-toolbar--lead .crm-list-toolbar__sort,
+  .crm-list-toolbar--lead .crm-list-toolbar__page-size-wrap {
+    flex: 0 1 auto;
+    max-width: none;
+    width: auto;
+    min-width: 0;
+  }
+
+  .crm-list-toolbar--lead .crm-list-toolbar__divider {
+    display: none;
+  }
+
+  .crm-list-toolbar--lead .crm-list-toolbar__actions {
+    width: 100%;
+    justify-content: flex-start;
+    margin-left: 0;
+  }
+}
+
+.crm-list-toolbar__actions.ant-space {
+  flex-wrap: nowrap;
+}
+
+.crm-lead-list-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 0 0 10px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(13, 148, 136, 0.06);
+  border: 1px solid rgba(13, 148, 136, 0.14);
+}
+
+.crm-lead-list-status__loaded {
+  font-size: 13px;
+  color: rgba(15, 23, 42, 0.72);
+}
+
+.crm-lead-list-status__selected {
+  margin: 0;
+  font-weight: 600;
+}
+
+html.dark .crm-lead-list-status,
+.erp-app-shell--dark .crm-lead-list-status {
+  background: rgba(0, 212, 170, 0.08);
+  border-color: rgba(0, 212, 170, 0.22);
+}
+
+html.dark .crm-lead-list-status__loaded,
+.erp-app-shell--dark .crm-lead-list-status__loaded {
+  color: rgba(232, 234, 240, 0.85);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
